@@ -10,7 +10,7 @@ about.html        Bio, skills, education
 experience.html   Work timeline (Tapza, Nervaya, Infosys)
 projects.html     Project grid
 cv.html           CV page (prints cleanly)
-contact.html      Contact details + Netlify form
+contact.html      Contact details
 css/              base · layout · components · animations
 js/               components.js (nav/footer inject) · main.js (reveals, smooth scroll)
 partials/         nav.html · footer.html  (edit nav/footer ONCE here)
@@ -32,7 +32,6 @@ python3 -m http.server 8000
 
 - **Drag & drop:** zip this folder (or drag it) into the Netlify dashboard.
 - **Git:** push to GitHub and connect the repo (no build command; publish directory `.`).
-- The contact form (`contact.html`) uses **Netlify Forms** — it activates automatically once deployed; submissions appear in your Netlify dashboard.
 
 ## Editing
 

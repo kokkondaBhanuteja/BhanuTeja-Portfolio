@@ -38,7 +38,7 @@
         <div class="section__head reveal">
           <span class="eyebrow">Contact</span>
           <h1 class="h2">Let's talk</h1>
-          <p class="section__lead">I'm open to full stack and backend roles, on-site or remote. Send a message, or email me directly.</p>
+          <p class="section__lead">I'm open to full stack and backend roles, on-site or remote.</p>
         </div>
 
         <div class="contact__grid">
@@ -84,26 +84,14 @@
             </div>
           </div>
 
-          <!-- Form (Netlify Forms — works once deployed to Netlify) -->
-          <form class="reveal" name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field">
-            <input type="hidden" name="form-name" value="contact" />
-            <p hidden><label>Don't fill this out: <input name="bot-field" /></label></p>
-            <div class="field">
-              <label for="name">Name</label>
-              <input id="name" name="name" type="text" required placeholder="Your name" />
+          <div class="card reveal">
+            <h2>Email is the best way to reach me</h2>
+            <p>Tell me about the role or project, and I'll write back.</p>
+            <div class="hero__cta contact__cta">
+              <a class="btn btn--primary" href="mailto:bhanutejakokkonda@gmail.com?subject=Hello%20Bhanu">Email me</a>
+              <a class="btn btn--ghost" href="resume.pdf" target="_blank" rel="noopener">Open resume</a>
             </div>
-            <div class="field">
-              <label for="email">Email</label>
-              <input id="email" name="email" type="email" required placeholder="you@example.com" />
-            </div>
-            <div class="field">
-              <label for="message">Message</label>
-              <textarea id="message" name="message" required
-                placeholder="What would you like to talk about?"></textarea>
-            </div>
-            <button class="btn btn--primary" type="submit">Send message</button>
-            
-          </form>
+          </div>
         </div>
       </div>
     </section>
