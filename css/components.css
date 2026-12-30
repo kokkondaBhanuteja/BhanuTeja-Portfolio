@@ -124,7 +124,8 @@
 .cv-links a, .cv-links span { display: inline-flex; align-items: center; gap: 8px; color: var(--ink-soft); font-weight: 500; font-size: .95rem; }
 .cv-links a:hover { color: var(--accent); }
 .cv-links svg { width: 18px; height: 18px; flex-shrink: 0; }
-.cv-download { flex-shrink: 0; }
+.cv-download { flex-shrink: 0; display: flex; flex-wrap: wrap; gap: 10px; }
+@media (min-width: 821px) { .cv-download { flex-direction: column; } .cv-download .btn { justify-content: center; } }
 .cv-section { margin-top: 40px; padding-top: 40px; border-top: 1px solid var(--border); }
 .cv-section > .eyebrow { display: block; margin-bottom: 22px; }
 .cv-highlights { display: grid; grid-template-columns: 1fr 1fr; gap: 13px 36px; }

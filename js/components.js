@@ -46,91 +46,101 @@ function initNav() {
   }
 }
 
-/* Slow dotted wave behind the top of every page. Still when the visitor
-   prefers reduced motion or presses "Pause background" in the footer. */
+/* Quiet dots on the white page. Only the dots around the mouse react: they
+   move aside and light up in colour, then settle back. Nothing moves by itself. */
 function initBackground() {
   const canvas = document.createElement('canvas');
   canvas.className = 'backdrop';
   canvas.setAttribute('aria-hidden', 'true');
   document.body.prepend(canvas);
   const ctx = canvas.getContext('2d');
-  const button = document.getElementById('motionToggle');
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
-  const GAP = 26;
-  let paused = false;
-  let onScreen = true;
+  const GAP = 24;
+  const REACH = 170;
+  const COLOURS = ['#4285f4', '#7c4dff', '#ea4335', '#fb8c00', '#34a853'];
+  const mouse = { x: 0, y: 0, glow: 0, inside: false };
+  const eased = { x: 0, y: 0 };
+  let dots = [];
   let frame = 0;
-  let last = 0;
-  let time = 8;
-  let textBoxes = [];
-  try { paused = localStorage.getItem('background-paused') === '1'; } catch { /* storage blocked */ }
 
-  // Measure every line of text near the top so no dot is drawn behind it
-  const measureText = () => {
-    const top = canvas.getBoundingClientRect().top;
-    textBoxes = [];
-    document.querySelectorAll('main :is(h1, h2, h3, p, li, a, span)').forEach((el) => {
+  // Lay out the dots over the whole page, leaving space around the menu and text
+  const layout = () => {
+    const width = document.documentElement.clientWidth;
+    const height = document.body.scrollHeight;
+    const boxes = [];
+    document.querySelectorAll('main :is(h1, h2, h3, p, li, a, span, div)').forEach((el) => {
+      if (![...el.childNodes].some((n) => n.nodeType === 3 && n.data.trim())) return;
       const range = document.createRange();
       range.selectNodeContents(el);
       for (const r of range.getClientRects()) {
-        if (r.width && r.top - top < canvas.clientHeight) {
-          textBoxes.push([r.left - 14, r.top - top - 8, r.right + 14, r.bottom - top + 12]);
-        }
+        boxes.push([r.left - 10, r.top + scrollY - 6, r.right + 10, r.bottom + scrollY + 6]);
       }
     });
-  };
-  const behindText = (x, y) => textBoxes.some(([l, t, r, b]) => x > l && x < r && y > t && y < b);
-
-  const draw = () => {
-    const w = canvas.clientWidth;
-    const h = canvas.clientHeight;
-    ctx.clearRect(0, 0, w, h);
-    ctx.fillStyle = '#0071e3';
-    for (let y = GAP / 2; y < h; y += GAP) {
-      for (let x = GAP / 2; x < w; x += GAP) {
-        if (behindText(x, y)) continue;
-        const wave = Math.sin(x * 0.006 + y * 0.004 - time * 0.55) + Math.sin(x * 0.003 - y * 0.008 + time * 0.35);
-        const lift = Math.max(0, wave / 2);
-        ctx.globalAlpha = 0.13 + lift * 0.42;
-        ctx.beginPath();
-        ctx.arc(x, y - lift * 5, 1 + lift * 0.9, 0, 6.3);
-        ctx.fill();
+    dots = [];
+    for (let y = 84; y < height; y += GAP) {
+      const row = boxes.filter(([, top, , bottom]) => y > top && y < bottom);
+      for (let x = GAP / 2; x < width; x += GAP) {
+        if (row.some(([left, , right]) => x > left && x < right)) continue;
+        dots.push([x, y, COLOURS[Math.floor(Math.random() * COLOURS.length)]]);
       }
     }
-  };
-  const tick = (now) => {
-    frame = requestAnimationFrame(tick);
-    if (now - last < 33) return; // about 30 frames a second is plenty
-    time += Math.min(now - last, 100) / 1000;
-    last = now;
-    draw();
-  };
-  const update = () => {
-    cancelAnimationFrame(frame);
-    if (button) {
-      button.hidden = reduced.matches;
-      button.textContent = paused ? 'Play background' : 'Pause background';
-    }
-    if (!paused && !reduced.matches && onScreen) frame = requestAnimationFrame(tick);
-  };
-
-  new ResizeObserver(() => {
     const scale = Math.min(devicePixelRatio || 1, 2);
     canvas.width = canvas.clientWidth * scale;
     canvas.height = canvas.clientHeight * scale;
     ctx.setTransform(scale, 0, 0, scale, 0, 0);
-    measureText();
     draw();
-  }).observe(canvas);
-  new IntersectionObserver(([entry]) => { onScreen = entry.isIntersecting; update(); }).observe(canvas);
-  reduced.addEventListener('change', update);
-  button?.addEventListener('click', () => {
-    paused = !paused;
-    try { localStorage.setItem('background-paused', paused ? '1' : '0'); } catch { /* storage blocked */ }
-    update();
-  });
-  document.fonts?.ready.then(() => { measureText(); draw(); });
-  update();
+  };
+
+  const draw = () => {
+    const h = canvas.clientHeight;
+    ctx.clearRect(0, 0, canvas.clientWidth, h);
+    for (const [x, pageY, colour] of dots) {
+      const y = pageY - scrollY;
+      if (y < -GAP || y > h + GAP) continue;
+      const dx = x - eased.x;
+      const dy = y - eased.y;
+      const distance = Math.hypot(dx, dy) || 1;
+      const pull = Math.max(0, 1 - distance / REACH);
+      const near = pull * pull * (3 - 2 * pull) * mouse.glow;
+      const push = reduced.matches ? 0 : near * 16;
+      ctx.globalAlpha = 1;
+      ctx.fillStyle = '#dfe2e7';
+      if (near > 0.02) {
+        ctx.globalAlpha = Math.min(1, 0.25 + near * 1.3);
+        ctx.fillStyle = colour;
+      }
+      ctx.beginPath();
+      ctx.arc(x + (dx / distance) * push, y + (dy / distance) * push, 1.1 + near * 1.9, 0, 6.3);
+      ctx.fill();
+    }
+  };
+
+  // Runs only while the dots are still catching up with the mouse
+  const tick = () => {
+    const target = mouse.inside ? 1 : 0;
+    eased.x += (mouse.x - eased.x) * 0.16;
+    eased.y += (mouse.y - eased.y) * 0.16;
+    mouse.glow += (target - mouse.glow) * 0.1;
+    const settled = Math.abs(target - mouse.glow) < 0.004 && Math.hypot(mouse.x - eased.x, mouse.y - eased.y) < 0.3;
+    if (settled) mouse.glow = target;
+    draw();
+    frame = settled ? 0 : requestAnimationFrame(tick);
+  };
+  const wake = () => { if (!frame) frame = requestAnimationFrame(tick); };
+
+  addEventListener('pointermove', (e) => {
+    if (e.pointerType === 'touch') return;
+    if (!mouse.inside && mouse.glow < 0.05) { eased.x = e.clientX; eased.y = e.clientY; }
+    mouse.x = e.clientX;
+    mouse.y = e.clientY;
+    mouse.inside = true;
+    wake();
+  }, { passive: true });
+  document.documentElement.addEventListener('pointerleave', () => { mouse.inside = false; wake(); });
+  addEventListener('scroll', draw, { passive: true });
+  new ResizeObserver(layout).observe(document.body);
+  addEventListener('resize', layout);
+  document.fonts?.ready.then(layout);
 }
 
 function initFooter() {
