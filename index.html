@@ -4,14 +4,14 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Bhanu Teja | Java Developer</title>
+  <title>Bhanu Teja Kokkonda | Full Stack Developer</title>
+  <meta name="description"
+    content="Full Stack Developer working with TypeScript, Node.js, React, PostgreSQL, C#/.NET and Android." />
   <link rel="stylesheet" href="styles.css" />
-  <!-- Prism.js CSS -->
+  <!-- Prism.js -->
   <link href="https://cdn.jsdelivr.net/npm/prismjs/themes/prism-tomorrow.css" rel="stylesheet" />
-
-  <!-- Prism.js Library -->
-  <script src="https://cdn.jsdelivr.net/npm/prismjs/prism.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/prismjs/components/prism-java.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/prismjs/prism.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/prismjs/components/prism-typescript.min.js" defer></script>
 
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -19,10 +19,16 @@
   <link
     href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap"
     rel="stylesheet" />
+  <style>
+    .timeline-description ul { padding-left: 1.2rem; }
+    .timeline-description li { margin-bottom: 0.5rem; }
+    .project-icon { display: grid; place-items: center; font-size: 4rem; color: #fff; background: var(--gradient-primary); }
+    .contact-item a { color: inherit; overflow-wrap: anywhere; }
+  </style>
 </head>
 
 <body class="dark-mode">
-  <div id="particle-container"></div>
+  <div id="particle-container" aria-hidden="true"></div>
 
   <header>
     <div class="container">
@@ -54,41 +60,35 @@
     <section id="home" class="hero-section">
       <div class="container">
         <div class="hero-content">
-          <h1 class="reveal-text">Bhanu Teja</h1>
-          <h2 class="reveal-text delay-1">Java Developer</h2>
+          <h1 class="reveal-text">Bhanu Teja Kokkonda</h1>
+          <h2 class="reveal-text delay-1">Full Stack Developer</h2>
           <p class="tagline reveal-text delay-2">
-            Building scalable, elegant solutions with Java excellence.
+            I build software that keeps working in the field, from on-site sync agents to web and Android apps.
           </p>
           <div class="cta-buttons">
             <a href="#projects" class="btn primary-btn">View My Work</a>
             <a href="#contact" class="btn secondary-btn">Get In Touch</a>
           </div>
           <div class="social-icons">
-            <a href="https://github.com/kokkondaBhanuteja" target="_blank"><i class="fab fa-github"></i></a>
-            <a href="https://www.linkedin.com/in/kokkonda-bhanu-teja-73a7b7214/" target="_blank"><i
-                class="fab fa-linkedin"></i></a>
+            <a href="https://github.com/kokkondaBhanuteja" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            <a href="https://linkedin.com/in/bhanu-teja-kokkonda" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
           </div>
         </div>
         <div class="hero-image">
           <div class="code-container">
-            <pre><code class="language-java">
-public class Developer {
-    private final String name = "Bhanu Teja";
-    private final String[] skills = {
-        "Java", "Spring Boot", "AWS",
-        "DevOps", "PostgreSQL"
-    };
-    
-    public String getGreeting() {
-        return "Welcome to my portfolio!";
-    }
-}
-                        </code></pre>
+            <pre><code class="language-typescript">const developer = {
+  name: "Bhanu Teja Kokkonda",
+  role: "Full Stack Developer",
+  backend: ["Node.js", "NestJS", ".NET 8"],
+  frontend: ["React", "Next.js"],
+  mobile: ["Kotlin", "Jetpack Compose"],
+  data: ["PostgreSQL", "Redis"],
+};</code></pre>
           </div>
         </div>
       </div>
       <div class="scroll-down">
-        <a href="#about">
+        <a href="#about" aria-label="Scroll to About">
           <span></span>
           <span></span>
           <span></span>
@@ -104,46 +104,35 @@ public class Developer {
           <div class="about-image">
             <div class="profile-img-container">
               <div class="profile-img-placeholder">
-                <!-- <i class="fas fa-user"></i> -->
-                <img src="./images/K.BhanuTeja.jpeg" alt="Bhanu Teja">
+                <img src="./images/K.BhanuTeja.jpeg" alt="Bhanu Teja Kokkonda">
               </div>
             </div>
           </div>
           <div class="about-text">
             <p>
-              Hello! I'm <strong>Bhanu Teja</strong>, a passionate Java
-              Developer currently in my <strong> final Year </strong> of B.Tech
-              . I specialize in building robust, scalable applications
-              using Java technologies and modern frameworks.
+              Hello! I'm <strong>Bhanu Teja</strong>, a Full Stack Developer at <strong>Tapza</strong>, a healthcare
+              SaaS company. I take features from client requirement to production: writing the spec, designing the
+              database and APIs, and building the screens people use.
             </p>
             <p>
-              With a strong foundation in <strong>Spring Core</strong>,
-              <strong>Spring Boot</strong>, and cloud technologies like
-              <strong>AWS</strong>, I focus on creating efficient solutions
-              that address real-world problems. My approach combines technical
-              excellence with a keen eye for architecture and performance
-              optimization.
-            </p>
-            <p>
-              I'm particularly interested in distributed systems,
-              microservices architecture, and DevOps practices that enhance
-              development workflows and application reliability.
+              I work mainly with <strong>TypeScript, Node.js, React and PostgreSQL</strong>, and have also shipped
+              production work in <strong>C#/.NET</strong> and <strong>Android</strong>.
             </p>
             <div class="key-highlights">
               <div class="highlight">
-                <i class="fas fa-code"></i>
-                <h3>Problem Solver</h3>
-                <p>Creating efficient solutions to complex challenges</p>
+                <i class="fas fa-code-branch"></i>
+                <h3>589 merged PRs</h3>
+                <p>Largest contributor on an 11-engineer team</p>
               </div>
               <div class="highlight">
-                <i class="fas fa-sitemap"></i>
-                <h3>Architecture Focus</h3>
-                <p>Designing scalable and maintainable systems</p>
+                <i class="fas fa-gauge-high"></i>
+                <h3>11 ms scoring</h3>
+                <p>For 5,000 items over a 598K-item catalogue</p>
               </div>
               <div class="highlight">
-                <i class="fas fa-rocket"></i>
-                <h3>Continuous Learner</h3>
-                <p>Always exploring new technologies and methods</p>
+                <i class="fas fa-database"></i>
+                <h3>64K+ records</h3>
+                <p>Migrated from legacy systems with zero skipped rows</p>
               </div>
             </div>
           </div>
@@ -155,109 +144,36 @@ public class Developer {
     <section id="skills" class="skills-section">
       <div class="container">
         <h2 class="section-title">Technical Skills</h2>
-        <div class="skills-categories">
-          <div class="skills-category">
-            <h3>Core Technologies</h3>
-            <div class="skills-grid">
-              <div class="skill-card">
-                <div class="skill-icon"><img width="40" height="40" src="./images/Java.svg"></div>
-                <h4>Java</h4>
-                <div class="skill-level">
-                  <div class="progress-bar">
-                    <div class="progress" style="width: 95%"></div>
-                  </div>
-                </div>
-              </div>
-              <div class="skill-card">
-                <div class="skill-icon"><img width="40" height="40" src="./images/Spring.svg" alt="spring-logo" /></div>
-                <h4>Spring Core</h4>
-                <div class="skill-level">
-                  <div class="progress-bar">
-                    <div class="progress" style="width: 90%"></div>
-                  </div>
-                </div>
-              </div>
-              <div class="skill-card">
-                <div class="skill-icon"><img width="40" height="40"
-                    src="https://img.icons8.com/officel/80/spring-logo.png" alt="spring-boot-logo" /></div>
-                <h4>Spring Boot</h4>
-                <div class="skill-level">
-                  <div class="progress-bar">
-                    <div class="progress" style="width: 85%"></div>
-                  </div>
-                </div>
-              </div>
-            </div>
+        <div class="skills-grid">
+          <div class="skill-card">
+            <div class="skill-icon"><i class="fas fa-code"></i></div>
+            <h3>Languages</h3>
+            <p>TypeScript, JavaScript, Python, C#, Java, SQL</p>
           </div>
-
-          <div class="skills-category">
-            <h3>DevOps & Cloud</h3>
-            <div class="skills-grid">
-              <div class="skill-card">
-                <div class="skill-icon"><img width="40" height="40" src="./images/AWS.svg"></div>
-                <h4>AWS</h4>
-                <div class="skill-level">
-                  <div class="progress-bar">
-                    <div class="progress" style="width: 80%"></div>
-                  </div>
-                </div>
-              </div>
-              <div class="skill-card">
-                <div class="skill-icon">
-                  <img width="40" height="40" src="./images/Jenkins.svg">
-                </div>
-                <h4>Jenkins</h4>
-                <div class="skill-level">
-                  <div class="progress-bar">
-                    <div class="progress" style="width: 75%"></div>
-                  </div>
-                </div>
-              </div>
-              <div class="skill-card">
-                <div class="skill-icon">
-                  <img width="100" height="100" src="./images/prometheusGraphana.svg">
-                </div>
-                <h4>Grafana</h4>
-                <div class="skill-level">
-                  <div class="progress-bar">
-                    <div class="progress" style="width: 70%"></div>
-                  </div>
-                </div>
-              </div>
-            </div>
+          <div class="skill-card">
+            <div class="skill-icon"><i class="fas fa-server"></i></div>
+            <h3>Backend</h3>
+            <p>Node.js, NestJS, FastAPI, .NET 8, Spring Boot, REST APIs, BullMQ, JWT, RBAC</p>
           </div>
-
-          <div class="skills-category">
-            <h3>Databases</h3>
-            <div class="skills-grid">
-              <div class="skill-card">
-                <div class="skill-icon"><img width="40" height="40" src="./images/PostgresSQL.svg"></div>
-                <h4>PostgreSQL</h4>
-                <div class="skill-level">
-                  <div class="progress-bar">
-                    <div class="progress" style="width: 85%"></div>
-                  </div>
-                </div>
-              </div>
-              <div class="skill-card">
-                <div class="skill-icon"><img width="40" height="40" src="./images/SQL_Developer.svg"></div>
-                <h4>OracleDB</h4>
-                <div class="skill-level">
-                  <div class="progress-bar">
-                    <div class="progress" style="width: 80%"></div>
-                  </div>
-                </div>
-              </div>
-              <div class="skill-card">
-                <div class="skill-icon"><img width="40" height="40" src="./images/MongoDB.svg"></div>
-                <h4>MongoDB</h4>
-                <div class="skill-level">
-                  <div class="progress-bar">
-                    <div class="progress" style="width: 75%"></div>
-                  </div>
-                </div>
-              </div>
-            </div>
+          <div class="skill-card">
+            <div class="skill-icon"><i class="fas fa-mobile-screen"></i></div>
+            <h3>Frontend &amp; Mobile</h3>
+            <p>React, Next.js, TanStack Query, Tailwind CSS, Kotlin, Jetpack Compose (Android)</p>
+          </div>
+          <div class="skill-card">
+            <div class="skill-icon"><i class="fas fa-database"></i></div>
+            <h3>Data</h3>
+            <p>PostgreSQL, pgvector, Redis, SQLite, MongoDB, MySQL, Prisma, query optimization</p>
+          </div>
+          <div class="skill-card">
+            <div class="skill-icon"><i class="fas fa-robot"></i></div>
+            <h3>AI</h3>
+            <p>OpenAI API, LLM pipelines, MCP servers, Azure Document Intelligence (OCR)</p>
+          </div>
+          <div class="skill-card">
+            <div class="skill-icon"><i class="fas fa-cloud"></i></div>
+            <h3>Cloud &amp; Monitoring</h3>
+            <p>AWS, Docker, Terraform, GitHub Actions, Prometheus, Grafana</p>
           </div>
         </div>
       </div>
@@ -271,29 +187,16 @@ public class Developer {
           <div class="timeline-item">
             <div class="timeline-dot"></div>
             <div class="timeline-content">
-              <h3>Java Developer Intern</h3>
-              <h4>Infosys</h4>
-              <p class="timeline-date">May 2024 - Aug 2024</p>
+              <h3>Full Stack Developer</h3>
+              <h4>Tapza (Healthcare SaaS)</h4>
+              <p class="timeline-date">Sep 2025 - Present (full-time since Jul 2026, intern before that)</p>
               <div class="timeline-description">
                 <ul>
-                  <li>
-                    Developed features for a Spring Boot microservices
-                    application
-                  </li>
-                  <li>
-                    Served as Scrum Master for a 5-member development team
-                  </li>
-                  <li>
-                    Implemented RESTful APIs and integrated with PostgreSQL
-                    database
-                  </li>
-                  <li>
-                    Utilized DevOps tools like Jenkins for CI/CD pipeline
-                  </li>
-                  <li>
-                    Collaborated with senior developers to optimize
-                    application performance
-                  </li>
+                  <li>Built a Windows sync agent end to end that reads three legacy systems on site and pushes changes to the cloud</li>
+                  <li>Largest contributor (35% of commits) to a multi-tenant platform with 761 REST endpoints and 205 tables</li>
+                  <li>Built a field-sales module for web and Android: route planning, visit check-in, maps, orders and billing</li>
+                  <li>Built an AI invoice-reading pipeline with item matching and a review grid before saving</li>
+                  <li>Delivered a hospital pharmacy module end to end in 25 merged PRs</li>
                 </ul>
               </div>
             </div>
@@ -301,16 +204,36 @@ public class Developer {
           <div class="timeline-item">
             <div class="timeline-dot"></div>
             <div class="timeline-content">
-              <h3>Engineering Student</h3>
-              <h4>Bachelor of Technology</h4>
-              <p class="timeline-date">2022 - Present</p>
+              <h3>Freelance Full-Stack Developer</h3>
+              <h4>Nervaya</h4>
+              <p class="timeline-date">2025</p>
               <div class="timeline-description">
                 <p>
-                  Currently in my 3rd year of undergraduate engineering
-                  program with a focus on Computer Science. Maintaining strong
-                  academic record while participating in coding competitions
-                  and hackathons.
+                  Built and deployed a MERN platform for therapist booking, assessments and e-commerce, with
+                  booking-conflict prevention and webhook-verified Razorpay payments.
                 </p>
+              </div>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <h3>Java Developer Intern</h3>
+              <h4>Infosys Springboard</h4>
+              <p class="timeline-date">Dec 2024 - Feb 2025</p>
+              <div class="timeline-description">
+                <p>Built the Quick Park Assist app in a team and served as its Scrum Master.</p>
+              </div>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <h3>B.Tech in Computer Science and Engineering</h3>
+              <h4>Vaagdevi College of Engineering (Autonomous), Warangal</h4>
+              <p class="timeline-date">2022 - 2026</p>
+              <div class="timeline-description">
+                <p>CGPA: 8.25/10</p>
               </div>
             </div>
           </div>
@@ -324,67 +247,62 @@ public class Developer {
         <h2 class="section-title">Featured Projects</h2>
         <div class="projects-grid">
           <div class="project-card">
-            <div class="project-image">
-              <img src="./images/urbix.png" alt="URBIX Project" />
-            </div>
+            <div class="project-image project-icon" aria-hidden="true"><i class="fas fa-car-battery"></i></div>
             <div class="project-content">
-              <h3>URBIX</h3>
-              <p class="project-tags">Spring Boot, PostgreSQL, AWS</p>
+              <h3>Battery Monitor (simulation)</h3>
+              <p class="project-tags">Python, SQLite, Claude Code</p>
               <p class="project-description">
-                A real estate investment platform providing market analysis,
-                investment opportunities, and portfolio management features.
+                Simulates a 14-cell lithium-ion pack with a basic management system. It detects a simulated loose
+                connection 19 minutes before overheating, and disconnects the pack if it gets too hot.
+              </p>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <div class="project-image project-icon" aria-hidden="true"><i class="fas fa-magnifying-glass-chart"></i></div>
+            <div class="project-content">
+              <h3>Job-Hunt Career OS</h3>
+              <p class="project-tags">Python, FastAPI, PostgreSQL, pgvector, React, LLMs, MCP</p>
+              <p class="project-description">
+                Self-hosted platform with 63 API endpoints, 14 data-source plugins and an MCP server with 25 tools. An
+                event-driven pipeline scores job postings with LLMs.
               </p>
               <div class="project-links">
-                <a href="https://github.com/kokkondaBhanuteja/URBIX" class="btn small-btn"><i class="fas fa-link"></i> Live Demo</a>
-                <a href="https://github.com/kokkondaBhanuteja/URBIX" class="btn small-btn"><i class="fab fa-github"></i>
-                  GitHub</a>
+                <a href="https://github.com/kokkondaBhanuteja/job-hunt" class="btn small-btn"><i class="fab fa-github"></i> GitHub</a>
               </div>
             </div>
           </div>
 
           <div class="project-card">
             <div class="project-image">
-              <img src="./images/der_derma.png" alt="Dr. Derma Project" />
+              <img src="./images/quick-park-assist.png" alt="Quick Park Assist screenshot" loading="lazy" />
+            </div>
+            <div class="project-content">
+              <h3>Quick Park Assist</h3>
+              <p class="project-tags">Java, Spring Boot, Thymeleaf, MySQL, Prometheus, Grafana</p>
+              <p class="project-description">
+                Smart-parking app with OTP verification, slot reservations, EV charging bookings and monitoring. Built
+                in a team at Infosys Springboard.
+              </p>
+              <div class="project-links">
+                <a href="https://github.com/kokkondaBhanuteja/quick-park-assist" class="btn small-btn"><i class="fab fa-github"></i> GitHub</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <div class="project-image">
+              <img src="./images/der_derma.png" alt="Dr. Derma screenshot" loading="lazy" />
             </div>
             <div class="project-content">
               <h3>Dr. Derma</h3>
-              <p class="project-tags">Java, Spring Boot, ML Integration</p>
+              <p class="project-tags">Python, Flask, React, MongoDB, Gemini API</p>
               <p class="project-description">
-                AI-based skincare recommendation system that analyzes user
-                skin concerns and provides personalized product
-                recommendations.
+                Team-built web app that turns a skin questionnaire into a personal skincare and diet plan using an LLM.
               </p>
-              <div class="project-links">
-                <a href="https://github.com/kokkondaBhanuteja/dr_derma" class="btn small-btn"><i class="fas fa-link"></i> Live Demo</a>
-                <a href="https://github.com/kokkondaBhanuteja/dr_derma" class="btn small-btn"><i class="fab fa-github"></i>
-                  GitHub</a>
-              </div>
-            </div>
-          </div>
-
-          <div class="project-card">
-            <div class="project-image">
-              <img src="./images/quick-park-assist.png" alt="QuickPark Assist Project" />
-            </div>
-            <div class="project-content">
-              <h3>QuickPark Assist</h3>
-              <p class="project-tags">
-                Java, Spring Boot, MySQL, IoT Integration
-              </p>
-              <p class="project-description">
-                Smart parking management system enabling users to find, book,
-                and manage parking spots with additional services like EV
-                charging.
-              </p>
-              <div class="project-links">
-                <a href="https://github.com/kokkondaBhanuteja/quick-park-assist" class="btn small-btn"><i class="fas fa-link"></i> Live Demo</a>
-                <a href="https://github.com/kokkondaBhanuteja/quick-park-assist" class="btn small-btn"><i
-                    class="fab fa-github"></i> GitHub</a>
-              </div>
             </div>
           </div>
         </div>
-      </div>
       </div>
     </section>
 
@@ -392,56 +310,26 @@ public class Developer {
     <section id="contact" class="contact-section">
       <div class="container">
         <h2 class="section-title">Get In Touch</h2>
-        <div class="contact-content">
-          <div class="contact-info">
-            <h3>Let's Connect</h3>
-            <p>
-              I'm currently available for freelance work and job
-              opportunities. Feel free to reach out if you want to discuss
-              potential projects or just want to say hello!
-            </p>
-            <div class="contact-details">
-              <div class="contact-item">
-                <i class="fas fa-envelope"></i>
-                <p>bhanuteja.edunet@gmail.com</p>
-              </div>
-              <div class="contact-item">
-                <i class="fas fa-phone"></i>
-                <p>+91 9347305870</p>
-              </div>
-              <div class="contact-item">
-                <i class="fas fa-map-marker-alt"></i>
-                <p>Hyderabad, Telangana, India</p>
-              </div>
+        <div class="contact-info">
+          <h3>Let's Connect</h3>
+          <p>I'm open to full stack roles in Hyderabad or remote. Email is the best way to reach me.</p>
+          <div class="contact-details">
+            <div class="contact-item">
+              <i class="fas fa-envelope"></i>
+              <p><a href="mailto:bhanutejakokkonda@gmail.com">bhanutejakokkonda@gmail.com</a></p>
             </div>
-            <div class="social-links">
-              <a href="https://github.com/kokkondaBhanuteja" target="_blank"><i class="fab fa-github"></i></a>
-              <a href="https://www.linkedin.com/in/kokkonda-bhanu-teja-73a7b7214/" target="_blank"><i
-                  class="fab fa-linkedin"></i></a>
-              <a href="#" target="_blank"><i class="fab fa-twitter"></i></a>
+            <div class="contact-item">
+              <i class="fas fa-phone"></i>
+              <p><a href="tel:+917893881841">+91 78938 81841</a></p>
+            </div>
+            <div class="contact-item">
+              <i class="fas fa-map-marker-alt"></i>
+              <p>Warangal, India</p>
             </div>
           </div>
-          <div class="contact-form">
-            <form id="contactForm" action="https://formsubmit.co/bhanuteja.edunet@gmail.com">
-              <div class="form-group">
-                <input type="text" id="name" name="name" placeholder="Your Name" required />
-                <span class="error-message" id="nameError"></span>
-              </div>
-              <div class="form-group">
-                <input type="email" id="email" name="email" placeholder="Your Email" required />
-                <span class="error-message" id="emailError"></span>
-              </div>
-              <div class="form-group">
-                <input type="text" id="subject" name="subject" placeholder="Subject" />
-              </div>
-              <div class="form-group">
-                <textarea id="message" name="message" placeholder="Your Message" required></textarea>
-                <span class="error-message" id="messageError"></span>
-              </div>
-              <button type="submit" class="btn primary-btn">
-                Send Message
-              </button>
-            </form>
+          <div class="cta-buttons">
+            <a href="mailto:bhanutejakokkonda@gmail.com" class="btn primary-btn">Email Me</a>
+            <a href="https://linkedin.com/in/bhanu-teja-kokkonda" target="_blank" rel="noopener" class="btn secondary-btn">LinkedIn</a>
           </div>
         </div>
       </div>
@@ -452,8 +340,8 @@ public class Developer {
     <div class="container">
       <div class="footer-content">
         <div class="footer-logo">
-          <h3>Bhanu Teja</h3>
-          <p>Java Developer</p>
+          <h3>Bhanu Teja Kokkonda</h3>
+          <p>Full Stack Developer</p>
         </div>
         <div class="footer-links">
           <ul>
@@ -466,18 +354,17 @@ public class Developer {
           </ul>
         </div>
         <div class="footer-social">
-          <a href="https://github.com/kokkondaBhanuteja" target="_blank"><i class="fab fa-github"></i></a>
-          <a href="https://www.linkedin.com/in/kokkonda-bhanu-teja-73a7b7214/" target="_blank"><i class="fab fa-linkedin"></i></a>
-          <a href="#" target="_blank"><i class="fab fa-twitter"></i></a>
+          <a href="https://github.com/kokkondaBhanuteja" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+          <a href="https://linkedin.com/in/bhanu-teja-kokkonda" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
         </div>
       </div>
       <div class="copyright">
-        <p>&copy; 2025 Kokkonda Bhanu Teja. All rights reserved.</p>
+        <p>&copy; 2026 Bhanu Teja Kokkonda. All rights reserved.</p>
       </div>
     </div>
   </footer>
 
-  <a href="#home" class="back-to-top">
+  <a href="#home" class="back-to-top" aria-label="Back to top">
     <i class="fas fa-arrow-up"></i>
   </a>
 
