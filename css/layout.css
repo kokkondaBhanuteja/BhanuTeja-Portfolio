@@ -93,7 +93,9 @@ main { display: block; }
 .footer__cols h3 { color: #a1a1a6; font-size: 1rem; font-weight: 500; letter-spacing: -.01em; margin-bottom: 14px; }
 .footer__cols :is(a, p) { display: block; width: fit-content; padding: 5px 0; }
 .footer__name { margin-top: clamp(44px, 6vw, 84px); text-align: center; white-space: nowrap; font-weight: 600; font-size: 10.1vw; line-height: 1; letter-spacing: -.055em; }
-.footer__base { display: flex; justify-content: space-between; gap: 14px; padding-block: 22px 26px; font-size: .95rem; }
+.footer__base button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; }
+.footer__base button:hover { text-decoration: underline; }
+.footer__base { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 14px; padding-block: 22px 26px; font-size: .95rem; }
 
 /* ---------- Generic grids ---------- */
 .grid { display: grid; gap: clamp(36px, 5vw, 60px) 28px; }
