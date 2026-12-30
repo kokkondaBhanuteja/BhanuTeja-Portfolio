@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Battery Monitor | Bhanu Teja Kokkonda</title>
+  <meta name="description" content="A simulated battery pack that finds a loose connection before it overheats." />
+  <link rel="canonical" href="https://kokkondabhanuteja.netlify.app/battery-monitor" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://kokkondabhanuteja.netlify.app/battery-monitor" />
+  <meta property="og:title" content="Battery Monitor | Bhanu Teja Kokkonda" />
+  <meta property="og:description" content="A simulated battery pack that finds a loose connection before it overheats." />
+  <meta property="og:image" content="https://kokkondabhanuteja.netlify.app/images/og-image.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231d1d1f'/%3E%3Ctext x='32' y='45' font-family='sans-serif' font-size='36' font-weight='600' fill='white' text-anchor='middle'%3EB%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400..700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/site.css" />
+  <script src="js/site.js" defer></script>
+</head>
+
+<body>
+  <div class="wrap">
+    <nav class="bar" aria-label="Site"><a href="index.html">Bhanu Teja Kokkonda</a><a href="index.html#work">All work</a></nav>
+  </div>
+  <main class="wrap">
+    <header class="project">
+      <h1>Battery Monitor</h1>
+      <p class="lead">A simulated battery pack and its monitor. <span class="grey">Personal project, 2026.</span></p>
+      <div class="panel" style="--c:#ffc4bb; view-transition-name:battery-monitor">
+        <div role="img" aria-label="Pack temperature over time, rising to 55 degrees, then cooling to 40">
+          <svg class="art battery big" viewBox="0 0 660 260" aria-hidden="true"><path class="area" d="M0 238L4 236L9 235L13 234L18 233L22 232L26 231L31 229L35 228L40 227L44 223L48 215L53 206L57 197L62 188L66 179L70 171L75 162L79 154L84 146L88 138L92 131L97 123L101 115L106 108L110 101L114 94L119 87L123 80L128 73L132 72L136 75L141 77L145 80L150 83L154 86L158 89L163 92L167 94L172 97L176 99L180 102L185 104L189 107L194 109L198 112L202 114L207 116L211 118L216 121L220 123L224 125L229 127L233 129L238 131L242 133L246 135L251 137L255 139L260 141L264 143L268 144L273 146L277 147L282 149L286 150L290 152L295 154L299 154L304 154L308 155L312 155L317 155L321 156L326 156L330 156L334 156L339 157L343 157L348 157L352 158L356 159L361 160L365 161L370 162L374 163L378 164L383 165L387 166L392 167L396 168L400 169L405 170L409 171L414 172L418 173L422 174L427 174L431 175L436 176L440 177L444 178L449 178L453 180L458 180L462 181L466 182L471 182L475 183L480 184L484 184L488 185L493 186L497 186L502 187L506 188L510 188L515 189L519 190L524 190L528 191L532 191L537 192L541 192L546 193L550 193L554 194L559 194L563 194L568 195L572 195L576 196L581 196L585 197L590 197L594 198L598 198L603 198L607 199L612 199L616 200L620 200L625 201L629 201L634 201L638 202L642 202L647 202L651 203L656 203L660 203L664 204L664 262L0 262z" fill="#f0685a"/><path class="draw" pathLength="1" d="M0 238L4 236L9 235L13 234L18 233L22 232L26 231L31 229L35 228L40 227L44 223L48 215L53 206L57 197L62 188L66 179L70 171L75 162L79 154L84 146L88 138L92 131L97 123L101 115L106 108L110 101L114 94L119 87L123 80L128 73L132 72L136 75L141 77L145 80L150 83L154 86L158 89L163 92L167 94L172 97L176 99L180 102L185 104L189 107L194 109L198 112L202 114L207 116L211 118L216 121L220 123L224 125L229 127L233 129L238 131L242 133L246 135L251 137L255 139L260 141L264 143L268 144L273 146L277 147L282 149L286 150L290 152L295 154L299 154L304 154L308 155L312 155L317 155L321 156L326 156L330 156L334 156L339 157L343 157L348 157L352 158L356 159L361 160L365 161L370 162L374 163L378 164L383 165L387 166L392 167L396 168L400 169L405 170L409 171L414 172L418 173L422 174L427 174L431 175L436 176L440 177L444 178L449 178L453 180L458 180L462 181L466 182L471 182L475 183L480 184L484 184L488 185L493 186L497 186L502 187L506 188L510 188L515 189L519 190L524 190L528 191L532 191L537 192L541 192L546 193L550 193L554 194L559 194L563 194L568 195L572 195L576 196L581 196L585 197L590 197L594 198L598 198L603 198L607 199L612 199L616 200L620 200L625 201L629 201L634 201L638 202L642 202L647 202L651 203L656 203L660 203L664 204" fill="none" stroke="#1d1d1f" stroke-width="3.500" stroke-linejoin="round" stroke-linecap="round"/><g class="pop p1"><circle cx="44" cy="223" r="7" fill="#fff" stroke="#1d1d1f" stroke-width="3"/><text x="58" y="243" text-anchor="start">Fault found</text></g><g class="pop p2"><circle cx="128" cy="73" r="7" fill="#fff" stroke="#1d1d1f" stroke-width="3"/><text x="142" y="67" text-anchor="start">Disconnected at 55 °C</text></g><g class="pop p3"><circle cx="295" cy="154" r="7" fill="#fff" stroke="#1d1d1f" stroke-width="3"/><text x="301" y="136" text-anchor="start">Reconnected at 40 °C</text></g></svg>
+          <svg class="art battery small" viewBox="0 0 360 260" aria-hidden="true"><path class="area" d="M0 238L4 236L9 235L14 234L18 233L22 232L27 231L31 229L36 228L40 227L45 223L50 215L54 206L58 197L63 188L68 179L72 171L76 162L81 154L86 146L90 138L94 131L99 123L103 115L108 108L112 101L117 94L122 87L126 80L130 73L135 72L140 75L144 77L148 80L153 83L158 86L162 89L166 92L171 94L176 97L180 99L184 102L189 104L194 107L198 109L202 112L207 114L212 116L216 118L221 121L225 123L229 125L234 127L238 129L243 131L248 133L252 135L256 137L261 139L266 141L270 143L274 144L279 146L284 147L288 149L292 150L297 152L302 154L306 154L310 154L315 155L320 155L324 155L328 156L333 156L338 156L342 156L346 157L351 157L356 157L360 158L364 159L364 262L0 262z" fill="#f0685a"/><path class="draw" pathLength="1" d="M0 238L4 236L9 235L14 234L18 233L22 232L27 231L31 229L36 228L40 227L45 223L50 215L54 206L58 197L63 188L68 179L72 171L76 162L81 154L86 146L90 138L94 131L99 123L103 115L108 108L112 101L117 94L122 87L126 80L130 73L135 72L140 75L144 77L148 80L153 83L158 86L162 89L166 92L171 94L176 97L180 99L184 102L189 104L194 107L198 109L202 112L207 114L212 116L216 118L221 121L225 123L229 125L234 127L238 129L243 131L248 133L252 135L256 137L261 139L266 141L270 143L274 144L279 146L284 147L288 149L292 150L297 152L302 154L306 154L310 154L315 155L320 155L324 155L328 156L333 156L338 156L342 156L346 157L351 157L356 157L360 158L364 159" fill="none" stroke="#1d1d1f" stroke-width="3.500" stroke-linejoin="round" stroke-linecap="round"/><g class="pop p1"><circle cx="45" cy="223" r="7" fill="#fff" stroke="#1d1d1f" stroke-width="3"/><text x="59" y="243" text-anchor="start">10 min</text></g><g class="pop p2"><circle cx="130" cy="73" r="7" fill="#fff" stroke="#1d1d1f" stroke-width="3"/><text x="144" y="67" text-anchor="start">55 °C</text></g><g class="pop p3"><circle cx="302" cy="154" r="7" fill="#fff" stroke="#1d1d1f" stroke-width="3"/><text x="302" y="136" text-anchor="middle">40 °C</text></g></svg>
+        </div>
+        <button type="button" hidden>Play again</button>
+      </div>
+    </header>
+
+    <section>
+      <h2>One run</h2>
+      <ul class="rows steps">
+        <li><h3>10 minutes</h3><p>A connection comes loose. Resistance goes up and the monitor gives a warning.</p></li>
+        <li><h3>29.5 minutes</h3><p>The pack reaches 55 °C. The monitor disconnects it.</p></li>
+        <li><h3>67 minutes</h3><p>The pack cools to 40 °C. The monitor connects it again.</p></li>
+        <li><h3>Resistance</h3><p>Voltage drop divided by current. Three times normal means a fault.</p></li>
+        <li><h3>Charge left</h3><p>Worked out by adding up the current over time.</p></li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Screens. <span class="grey">The report from one run.</span></h2>
+      <div class="shots battery-monitor">
+        <img src="images/battery-report.webp" width="880" height="1251" alt="Battery report with voltage, current, temperature and charge charts" loading="lazy" />
+      </div>
+    </section>
+
+    <section>
+      <h2 class="skills">Tools. <span class="grey">Python, SQLite, Claude Code</span></h2>
+    </section>
+
+    <section>
+      <footer>
+        <a class="next" style="--c:#d8caff" href="nervaya.html"><h2>Next: Nervaya</h2></a>
+      </footer>
+    </section>
+  </main>
+</body>
+
+</html>
