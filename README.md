@@ -5,16 +5,16 @@ A minimal, multi-page static portfolio. Plain HTML + CSS + JavaScript — no bui
 ## Structure
 
 ```
-index.html        Home (hero, stats, what I do, featured projects)
+index.html        Home (intro, selected work, what I do, jobs)
 about.html        Bio, skills, education
 experience.html   Work timeline (Tapza, Nervaya, Infosys)
 projects.html     Project grid
 cv.html           CV page (prints cleanly)
 contact.html      Contact details
 css/              base · layout · components · animations
-js/               components.js (nav/footer inject) · sync-demo.js (home page scene)
+js/               components.js (nav/footer inject)
 partials/         nav.html · footer.html  (edit nav/footer ONCE here)
-images/           project screenshots, profile photo, share image
+images/           project screenshots, share image
 resume.pdf        Downloadable résumé
 ```
 
