@@ -1,0 +1,21 @@
+# Netlify configuration — static site, no build step
+[build]
+  publish = "."
+
+# Nice clean URLs (optional): /about instead of /about.html
+[[redirects]]
+  from = "/about"
+  to = "/about.html"
+  status = 200
+[[redirects]]
+  from = "/experience"
+  to = "/experience.html"
+  status = 200
+[[redirects]]
+  from = "/projects"
+  to = "/projects.html"
+  status = 200
+[[redirects]]
+  from = "/contact"
+  to = "/contact.html"
+  status = 200

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script>document.documentElement.classList.add('js');</script>
+  <title>Projects | Bhanu Teja Kokkonda</title>
+  <meta name="description" content="Projects by Bhanu Teja Kokkonda: Tapza, Nervaya, Battery Monitor, Job-Hunt Career OS, Quick Park Assist and Dr. Derma." />
+  <link rel="canonical" href="https://kokkondabhanuteja.netlify.app/projects.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://kokkondabhanuteja.netlify.app/projects.html" />
+  <meta property="og:title" content="Projects | Bhanu Teja Kokkonda" />
+  <meta property="og:description" content="Projects by Bhanu Teja Kokkonda: Tapza, Nervaya, Battery Monitor, Job-Hunt Career OS, Quick Park Assist and Dr. Derma." />
+  <meta property="og:image" content="https://kokkondabhanuteja.netlify.app/images/og-image.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f172a'/%3E%3Ctext x='32' y='45' font-family='monospace' font-size='34' font-weight='700' fill='white' text-anchor='middle'%3EB%3C/text%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+</head>
+<body data-page="projects">
+  <div id="site-nav"></div>
+
+  <main id="main" class="page">
+    <section class="section">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="eyebrow">Projects</span>
+          <h1 class="h2">Things I've built</h1>
+          <p class="section__lead">Products used by real customers, plus personal and team projects.</p>
+        </div>
+        <div class="grid grid--2 reveal-stagger">
+          <article class="card project">
+            <div class="project__cover"><img src="images/proj-tapza.jpg" alt="Tapza pharmacy management system login page" loading="lazy" /></div>
+            <div class="project__body">
+              <span class="project__tag">Work</span>
+              <h3>Tapza pharmacy platform</h3>
+              <p>Multi-tenant software for pharmacies. I built its Windows sync agent, field-sales module and AI invoice reading, and work across the backend, web and Android apps.</p>
+              <div class="project__stack"><span class="chip">TypeScript</span><span class="chip">NestJS</span><span class="chip">React</span><span class="chip">PostgreSQL</span><span class="chip">Redis</span><span class="chip">C#</span></div>
+              <div class="project__links"><a href="experience.html">Role details</a></div>
+            </div>
+          </article>
+          <article class="card project">
+            <div class="project__cover"><img src="images/proj-nervaya.jpg" alt="Nervaya home page" loading="lazy" /></div>
+            <div class="project__body">
+              <span class="project__tag">Freelance, live</span>
+              <h3>Nervaya</h3>
+              <p>A sleep and wellness platform with a sleep assessment, a supplement store and consultation booking. It prevents double bookings and verifies Razorpay payments.</p>
+              <div class="project__stack"><span class="chip">MongoDB</span><span class="chip">Express</span><span class="chip">React</span><span class="chip">Node.js</span><span class="chip">Razorpay</span></div>
+              <div class="project__links"><a href="https://nervaya.com" target="_blank" rel="noopener">Live site</a></div>
+            </div>
+          </article>
+          <article class="card project">
+            <div class="project__cover project__cover--chart"><svg viewBox="0 0 640 400" role="img" aria-label="Pack temperature over two hours: fault spotted at 10 minutes, disconnected at 55 degrees, reconnected at 40 degrees">
+                <polyline points="20,295 36,291 52,289 68,286 84,266 100,244 116,220 132,199 148,177 164,159 180,147 196,154 212,162 228,169 244,176 260,182 276,188 292,194 308,199 324,205 340,209 356,213 372,219 388,220 404,221 420,221 436,223 452,225 468,227 484,230 500,232 516,235 532,238 548,240 564,242 580,244 596,247 612,249 628,250" />
+                <circle cx="73" cy="282" r="8" /><circle cx="178" cy="147" r="8" /><circle cx="378" cy="220" r="8" />
+                <text x="88" y="306">Fault spotted, 10 min</text><text x="194" y="134">Disconnected at 55 °C</text><text x="394" y="206">Reconnected at 40 °C</text>
+              </svg></div>
+            <div class="project__body">
+              <span class="project__tag">Simulation</span>
+              <h3>Battery Monitor</h3>
+              <p>Simulates a 14-cell lithium-ion pack and the system that protects it. It spots a loose connection 19 minutes before the pack overheats, and disconnects the pack if it gets too hot.</p>
+              <div class="project__stack"><span class="chip">Python</span><span class="chip">SQLite</span><span class="chip">Claude Code</span></div>
+            </div>
+          </article>
+          <article class="card project">
+            <div class="project__cover project__cover--facts"><dl class="cover-facts"><div><dt>63</dt><dd>API endpoints</dd></div><div><dt>14</dt><dd>job sources</dd></div><div><dt>25</dt><dd>MCP tools</dd></div></dl></div>
+            <div class="project__body">
+              <span class="project__tag">Personal project</span>
+              <h3>Job-Hunt Career OS</h3>
+              <p>A self-hosted job search tool. It collects postings and scores each one against my resume with a language model, with provider fallback and cost logging.</p>
+              <div class="project__stack"><span class="chip">Python</span><span class="chip">FastAPI</span><span class="chip">PostgreSQL</span><span class="chip">pgvector</span><span class="chip">React</span></div>
+              <div class="project__links"><a href="https://github.com/kokkondaBhanuteja/job-hunt" target="_blank" rel="noopener">GitHub</a></div>
+            </div>
+          </article>
+          <article class="card project">
+            <div class="project__cover"><img src="images/proj-quickpark.jpg" alt="Quick Park Assist home page" loading="lazy" /></div>
+            <div class="project__body">
+              <span class="project__tag">Team project</span>
+              <h3>Quick Park Assist</h3>
+              <p>A parking app built at Infosys Springboard. Drivers reserve a spot, book EV charging and confirm their account with a one-time password.</p>
+              <div class="project__stack"><span class="chip">Java</span><span class="chip">Spring Boot</span><span class="chip">Thymeleaf</span><span class="chip">MySQL</span></div>
+              <div class="project__links"><a href="https://github.com/kokkondaBhanuteja/quick-park-assist" target="_blank" rel="noopener">GitHub</a></div>
+            </div>
+          </article>
+          <article class="card project">
+            <div class="project__cover"><img src="images/proj-drderma.jpg" alt="Dr. Derma home page" loading="lazy" /></div>
+            <div class="project__body">
+              <span class="project__tag">Team project</span>
+              <h3>Dr. Derma</h3>
+              <p>Turns a short skin questionnaire into a personal skincare and diet plan, written by a language model.</p>
+              <div class="project__stack"><span class="chip">Python</span><span class="chip">Flask</span><span class="chip">React</span><span class="chip">MongoDB</span><span class="chip">Gemini API</span></div>
+            </div>
+          </article>
+        </div>
+        <div class="reveal more"><a class="btn btn--ghost" href="https://github.com/kokkondaBhanuteja" target="_blank" rel="noopener">More on GitHub</a></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="js/components.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
