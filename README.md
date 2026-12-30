@@ -12,7 +12,7 @@ projects.html     Project grid
 cv.html           CV page (prints cleanly)
 contact.html      Contact details
 css/              base · layout · components · animations
-js/               components.js (nav/footer inject) · main.js (reveals, smooth scroll)
+js/               components.js (nav/footer inject) · sync-demo.js (home page scene)
 partials/         nav.html · footer.html  (edit nav/footer ONCE here)
 images/           project screenshots, profile photo, share image
 resume.pdf        Downloadable résumé

@@ -75,6 +75,8 @@ ul { list-style: none; padding: 0; }
   border-radius: 6px;
 }
 
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
 .mono { font-family: var(--font-mono); }
 
 /* Section eyebrow — small, refined, uppercase label */
